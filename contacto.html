@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Evolid | Contacto</title>
+    <meta
+      name="description"
+      content="Comencemos tu proceso de evolucion con EVOLID. Agenda sesion, solicita diagnostico o pide mas informacion."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="top-social-bar">
+      <div class="container top-social-wrap">
+        <span class="top-social-label">Síguenos</span>
+        <div class="top-social-links">
+          <a href="#" aria-label="Instagram">Insta</a>
+          <a href="#" aria-label="Facebook">Face</a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand brand-logo" href="./index.html">
+          <img src="./logo_evolid.png" alt="Logo EVOLID" />
+        </a>
+        <button class="menu-btn" type="button" aria-label="Abrir menu">Menu</button>
+        <nav class="site-nav">
+          <a href="./index.html">Home</a>
+          <a href="./nosotros.html">Nosotros</a>
+          <a href="./servicios.html">Servicios</a>
+          <a class="active" href="./contacto.html">Contacto</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="section page-hero">
+        <div class="container">
+          <p class="eyebrow">Contacto / Agenda</p>
+          <h1>Comencemos tu proceso de evolucion.</h1>
+          <p class="lead">
+            Si buscas claridad, transformacion o apoyo estrategico para tu vida, tu empresa o tu
+            liderazgo, en EVOLID estamos para acompañarte. Completa el formulario y nos pondremos
+            en contacto contigo.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#agenda">Agenda una sesion</a>
+            <a class="btn btn-secondary" href="#contactForm">Solicita diagnostico</a>
+            <a class="btn btn-secondary" href="#contactForm">Quiero mas informacion</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container contact-grid">
+          <div class="contact-info">
+            <h2>Datos de contacto</h2>
+            <p><strong>Email:</strong> contacto@evolid.com</p>
+            <p><strong>Telefono:</strong> +34 600 000 000</p>
+            <p><strong>Horario:</strong> Lunes a Viernes, 9:00 a 18:00</p>
+            <p>
+              Tambien puedes escribirnos indicando si quieres una sesion inicial, un diagnostico o
+              mas informacion de servicios.
+            </p>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <label for="name">Nombre</label>
+            <input id="name" name="name" type="text" required />
+
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required />
+
+            <label for="message">Mensaje</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+
+            <button class="btn btn-primary" type="submit">Enviar mensaje</button>
+            <p class="form-msg" id="formMsg" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+
+      <section class="section booking-section" id="agenda">
+        <div class="container">
+          <p class="eyebrow">Agendamiento</p>
+          <h2>Agenda una sesion</h2>
+          <p class="lead">
+            Reserva tu hora, evita cruces de agenda y exporta el listado en CSV para abrirlo en
+            Excel.
+          </p>
+
+          <div class="booking-grid">
+            <form class="booking-form" id="bookingForm" novalidate>
+              <label for="bookingName">Nombre</label>
+              <input id="bookingName" name="bookingName" type="text" required />
+
+              <label for="bookingEmail">Email</label>
+              <input id="bookingEmail" name="bookingEmail" type="email" required />
+
+              <label for="bookingService">Servicio</label>
+              <select id="bookingService" name="bookingService" required>
+                <option value="">Selecciona un servicio</option>
+                <option value="RE-CONECTA-TE">RE-CONECTA-TE</option>
+                <option value="ENCUENTRA-TE">ENCUENTRA-TE</option>
+                <option value="ORDENA-TE">ORDENA-TE</option>
+                <option value="PROYECTA-TE">PROYECTA-TE</option>
+              </select>
+
+              <label for="bookingDate">Fecha</label>
+              <input id="bookingDate" name="bookingDate" type="date" required />
+
+              <label for="bookingTime">Hora</label>
+              <select id="bookingTime" name="bookingTime" required>
+                <option value="">Selecciona una hora</option>
+                <option value="09:00">09:00</option>
+                <option value="10:00">10:00</option>
+                <option value="11:00">11:00</option>
+                <option value="12:00">12:00</option>
+                <option value="13:00">13:00</option>
+                <option value="15:00">15:00</option>
+                <option value="16:00">16:00</option>
+                <option value="17:00">17:00</option>
+                <option value="18:00">18:00</option>
+              </select>
+
+              <label for="bookingMode">Modalidad</label>
+              <select id="bookingMode" name="bookingMode" required>
+                <option value="">Selecciona modalidad</option>
+                <option value="Online">Online</option>
+                <option value="Presencial">Presencial</option>
+              </select>
+
+              <label for="bookingNotes">Notas (opcional)</label>
+              <textarea id="bookingNotes" name="bookingNotes" rows="3"></textarea>
+
+              <button class="btn btn-primary" type="submit">Guardar reserva</button>
+              <p class="form-msg" id="bookingMsg" aria-live="polite"></p>
+            </form>
+
+            <div class="booking-panel">
+              <div class="booking-actions">
+                <button class="btn btn-secondary" id="exportBookingsBtn" type="button">
+                  Exportar CSV
+                </button>
+                <button class="btn btn-secondary" id="clearBookingsBtn" type="button">
+                  Limpiar todo
+                </button>
+              </div>
+
+              <p class="booking-empty" id="bookingEmpty">Aun no hay reservas registradas.</p>
+
+              <div class="booking-table-wrap">
+                <table class="booking-table" aria-label="Reservas agendadas">
+                  <thead>
+                    <tr>
+                      <th>Fecha</th>
+                      <th>Hora</th>
+                      <th>Servicio</th>
+                      <th>Nombre</th>
+                      <th></th>
+                    </tr>
+                  </thead>
+                  <tbody id="bookingRows"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <img class="footer-logo" src="./logo_evolid_en_blanco.png" alt="Logo EVOLID en blanco" />
+        <div class="footer-right">
+          <nav class="footer-menu" aria-label="Menu footer">
+            <a href="./index.html">Home</a>
+            <a href="./nosotros.html">Nosotros</a>
+            <a href="./servicios.html">Servicios</a>
+            <a href="./contacto.html">Contacto</a>
+          </nav>
+          <p class="footer-legal">2026 Evolid. Todos los derechos reservados.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
